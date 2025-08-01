@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BigFundsGadgets - Home</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Font Awesome (Optional) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    body.dark-mode {
+      background-color: #212529;
+      color: #f8f9fa;
+    }
+
+    .dark-mode .card,
+    .dark-mode .navbar,
+    .dark-mode footer {
+      background-color: #333 !important;
+      color: #f1f1f1 !important;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #f8f9fa, #e9ecef);
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .category img {
+      transition: transform 0.3s ease;
+    }
+
+    .category:hover img {
+      transform: scale(1.1);
+    }
+
+    .card {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      border: none;
+      border-radius: 15px;
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      border: none;
+      color: white;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebe5d;
+    }
+
+    .floating-whatsapp,
+    .floating-dark-toggle,
+    .floating-back-top {
+      position: fixed;
+      bottom: 20px;
+      z-index: 999;
+    }
+
+    .floating-whatsapp {
+      right: 20px;
+    }
+
+    .floating-dark-toggle {
+      left: 20px;
+    }
+
+    .floating-back-top {
+      right: 90px;
+    }
+
+    .floating-whatsapp img {
+      width: 60px;
+      height: 60px;
+    }
+
+    .floating-dark-toggle button,
+    .floating-back-top button {
+      background-color: #0d6efd;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 50px;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #f8f9fa;
+      font-size: 0.9rem;
+    }
+
+    /* Back to Top hidden by default */
+    .floating-back-top {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#">BigFundsGadgets</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center" data-aos="fade-up">
+  <h1 class="fw-bold mb-3">Latest Gadgets for Sale</h1>
+  <p class="text-muted">Discover top-notch gadgets at the best prices. Delivered fast, across Nigeria!</p>
+  <a href="#products" class="btn btn-primary mt-3 px-4 py-2">Shop Now</a>
+</section>
+
+<!-- Categories -->
+<section class="container my-5 text-center" id="categories">
+  <div class="row">
+    <div class="col category" data-aos="zoom-in">
+      <h4>Phones</h4>
+      <img src="wwroot/image/iphone13.png" alt="Phones" width="150"/>
+    </div>
+    <div class="col category" data-aos="zoom-in" data-aos-delay="100">
+      <h4>Laptops</h4>
+      <img src="wwroot/image/images2.png" alt="Laptops" width="130"/>
+    </div>
+    <div class="col category" data-aos="zoom-in" data-aos-delay="200">
+      <h4>Accessories</h4>
+      <img src="wwroot/image/image3.png" alt="Accessories" width="130"/>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="container" id="products">
+  <h2 class="text-center mb-4 fw-bold">New Arrivals</h2>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4 col-lg-3" data-aos="fade-up">
+      <div class="card h-100 text-center">
+        <img src="wwroot/image/iphone13.png" class="card-img-top" alt="iPhone 13">
+        <div class="card-body">
+          <h5 class="card-title">iPhone 13</h5>
+          <p class="card-text">$699</p>
+          <a href="https://wa.me/2349071995394?text=I'm%20interested%20in%20iPhone%2013" target="_blank" class="btn btn-whatsapp w-100">Buy on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+      <div class="card h-100 text-center">
+        <img src="wwroot/image/samsungs21.png" class="card-img-top" alt="Samsung Galaxy S21">
+        <div class="card-body">
+          <h5 class="card-title">Samsung S21</h5>
+          <p class="card-text">$599</p>
+          <a href="https://wa.me/2349071995394?text=I'm%20interested%20in%20Samsung%20S21" target="_blank" class="btn btn-whatsapp w-100">Buy on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+      <div class="card h-100 text-center">
+        <img src="wwroot/image/airpodpro.png" class="card-img-top" alt="AirPods Pro">
+        <div class="card-body">
+          <h5 class="card-title">AirPods Pro</h5>
+          <p class="card-text">$199</p>
+          <a href="https://wa.me/2349071995394?text=I'm%20interested%20in%20AirPods%20Pro" target="_blank" class="btn btn-whatsapp w-100">Buy on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+      <div class="card h-100 text-center">
+        <img src="wwroot/image/appleatch.png" class="card-img-top" alt="Apple Watch">
+        <div class="card-body">
+          <h5 class="card-title">Apple Watch</h5>
+          <p class="card-text">$299</p>
+          <a href="https://wa.me/2349071995394?text=I'm%20interested%20in%20Apple%20Watch" target="_blank" class="btn btn-whatsapp w-100">Buy on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-light py-5 text-center mt-5" data-aos="fade-in">
+  <div class="container">
+    <h4 class="mb-3 fw-semibold">Testimonials</h4>
+    <blockquote class="blockquote">
+      <p>“Great prices and fast delivery. Highly recommend BigFundsGadgets for all your gadget needs!”</p>
+      <footer class="blockquote-footer">John Doe</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-light text-dark pt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">BigFundsGadgets</h5>
+        <p>No. 12 Allen Avenue, Ikeja, Lagos, Nigeria</p>
+        <p><strong>Phone:</strong> <a href="tel:+2349071995394" class="text-dark">0907 199 5394</a></p>
+        <p><strong>Email:</strong> <a href="mailto:bigfundsgadgets@gmail.com" class="text-dark">bigfundsgadgets@gmail.com</a></p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#products" class="text-dark text-decoration-none">New Arrivals</a></li>
+          <li><a href="#categories" class="text-dark text-decoration-none">Categories</a></li>
+          <li><a href="https://wa.me/2349071995394" target="_blank" class="text-dark text-decoration-none">Chat on WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Follow Us</h5>
+        <a href="https://instagram.com/bigfundsgadgets" target="_blank" class="me-3 text-dark">
+          <i class="fab fa-instagram fa-lg"></i>
+        </a>
+        <a href="https://facebook.com/bigfundsgadgets" target="_blank" class="me-3 text-dark">
+          <i class="fab fa-facebook fa-lg"></i>
+        </a>
+        <a href="https://twitter.com/bigfundsgadgets" target="_blank" class="text-dark">
+          <i class="fab fa-twitter fa-lg"></i>
+        </a>
+      </div>
+    </div>
+    <div class="text-center border-top pt-3 pb-2 mt-4">
+      &copy; 2025 <strong>BigFundsGadgets</strong>. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<div class="floating-whatsapp">
+  <a href="https://wa.me/2349071995394?text=Hello%20BigFundsGadgets!" target="_blank">
+    <img src="https://img.icons8.com/color/96/whatsapp--v1.png" alt="WhatsApp Chat">
+  </a>
+</div>
+
+<div class="floating-dark-toggle">
+  <button onclick="document.body.classList.toggle('dark-mode')" title="Toggle Dark Mode">
+    <i class="fas fa-moon"></i>
+  </button>
+</div>
+
+<div class="floating-back-top">
+  <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  // Show Back to Top button when scrolled down
+  window.addEventListener('scroll', () => {
+    const backTop = document.querySelector('.floating-back-top');
+    if (window.scrollY > 300) {
+      backTop.style.display = 'block';
+    } else {
+      backTop.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>
